@@ -5,7 +5,7 @@ git clone "https://github.com/UnratedFilmIndustries/taiga-contrib-unrated.git"
 ```
 
 Taiga Back
-==========
+----------
 
 In your Taiga back python virtualenv install the pip package `taiga-contrib-unrated` with:
 
@@ -26,7 +26,7 @@ UNRATED_PROJECT_JOIN_ROLE="MemberRoleName"
 ```
 
 Taiga Front
-===========
+-----------
 
 Create a link in `taiga-front/dist` to the `front/` folder of the plugin:
 
