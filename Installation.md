@@ -23,7 +23,7 @@ Then modify your `taiga-back/settings/local.py` to include these lines:
 INSTALLED_APPS += ["taiga_contrib_unrated"]
 MIDDLEWARE_CLASSES += ["taiga_contrib_unrated.middleware.RequireAuthEverywhereMiddleware"]
 
-UNRATED_PROJECT_JOIN_ROLE="mitglied"
+UNRATED_PROJECT_JOIN_ROLE="MemberRoleName"
 ```
 
 ### Taiga Front
