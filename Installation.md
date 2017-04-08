@@ -29,36 +29,17 @@ UNRATED_PROJECT_JOIN_ROLE="MemberRoleName"
 
 ### Taiga Front
 
-Create a `plugins` directory in `taiga-front/dist` and link the cloned frontend code into it:
+Create a link in `taiga-front/dist` to the `front/` folder of the plugin:
 
 ```bash
 cd taiga-front/dist
-mkdir -p plugins
-cd plugins
-ln -s ../../../taiga-contrib-unrated/front/dist unrated
+ln -s ../../taiga-contrib-unrated/front unrated
 ```
 
-Include in your `taiga-front/dist/conf.json` in the `contribPlugins` list the value `"/plugins/unrated/unrated.json"`:
+In the header of `taiga-front/dist/index.html`, include the script `script-joinProject.js`, just like this:
 
-```json
-...
-    "contribPlugins": [
-        (...)
-        "/plugins/unrated/unrated.json"
-    ]
-...
-```
-
-In the plugin source dir `taiga-contrib-unrated` run
-
-```bash
-npm install
-```
-
-and use
-
-```
-gulp build
-```
-
-to regenerate the source.
+```html
+<head>
+    (...)
+    <script src="/unrated/script-joinProject.js"></script>
+</head>
