@@ -39,7 +39,9 @@ ln -s ../../taiga-contrib-unrated/front unrated
 In the header of `taiga-front/dist/index.html`, include the script `script-joinProject.js`, just like this:
 
 ```html
+(...)
 <head>
     (...)
     <script src="/unrated/script-joinProject.js"></script>
 </head>
+(...)
