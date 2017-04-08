@@ -23,6 +23,7 @@ Then modify your `taiga-back/settings/local.py` to include these lines:
 INSTALLED_APPS += ["taiga_contrib_unrated"]
 MIDDLEWARE_CLASSES += ["taiga_contrib_unrated.middleware.RequireAuthEverywhereMiddleware"]
 
+# Case-insensitive name (not slug) of the role that should be assigned to joined users
 UNRATED_PROJECT_JOIN_ROLE="MemberRoleName"
 ```
 
