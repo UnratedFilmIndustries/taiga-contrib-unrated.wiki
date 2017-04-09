@@ -32,7 +32,7 @@ Create a link in `taiga-front/dist` to the `front/` folder of the plugin:
 
 ```bash
 cd taiga-front/dist
-ln -s ../../taiga-contrib-unrated/front unrated
+ln -s ../../taiga-contrib-unrated/front/unrated unrated
 ```
 
 In the header of `taiga-front/dist/index.html`, include the script `script-joinProject.js`, just like this:
